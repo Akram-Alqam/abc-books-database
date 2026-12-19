@@ -74,10 +74,10 @@ INSERT INTO Branch VALUES (1, 'ABC Books - Bethlehem', '022345001', 'Bethlehem',
 INSERT INTO Branch VALUES (2, 'ABC Books - Ramallah',  '022345002', 'Ramallah',  102);
 INSERT INTO Branch VALUES (3, 'ABC Books - Hebron',    '022345003', 'Hebron',    103);
 
-INSERT INTO Employee VALUES (101, 'Akram Alqam',  'Bethlehem', 'Paul VI St',   'Palestine', 45, 1);
+INSERT INTO Employee VALUES (101, 'Akram Alqam',  'Bethlehem', 'Paul VI St', 'Palestine', 45, 1);
 INSERT INTO Employee VALUES (102, 'Lina Saleh',   'Ramallah',  'Rukab St', 'Palestine', 39, 2);
 INSERT INTO Employee VALUES (103, 'Mazen Battat', 'Hebron',    'Ein Sara St', 'Palestine', 50, 3);
-INSERT INTO Employee VALUES (104, 'Sara Haddad',  'Bethlehem', 'Star St',     'Palestine', 28, 1);
+INSERT INTO Employee VALUES (104, 'Sara Haddad',  'Bethlehem', 'Star St', 'Palestine', 28, 1);
 
 INSERT INTO EmployeeCellPhone VALUES (101, '0599111111');
 INSERT INTO EmployeeCellPhone VALUES (101, '0569111111');
